@@ -114,17 +114,16 @@ Non-GitHub sources (GitLab, `git.ashitaxi.com` Gitea, Discord-only links) are sk
 
 ## Adding addons that are not on horizonxi.info
 
-Some loaded addons (like `dynamic_entity_renamer`, `ffxifriendlist`, `xiui`) are not on horizonxi.info's approved list. If you find their GitHub repos, register them:
+Some loaded addons are not on horizonxi.info's approved list. If you find their GitHub repos, register them:
 
 ```powershell
-.\hxtools.ps1 set-addon-url xiui https://github.com/some-user/XIUI
-.\hxtools.ps1 set-addon-url ffxifriendlist https://github.com/some-user/FFXIFriendList
+.\hxtools.ps1 set-addon-url ExampleAddon https://github.com/some-user/ExampleAddon
 ```
 
 To remove:
 
 ```powershell
-.\hxtools.ps1 remove-addon-url ffxifriendlist
+.\hxtools.ps1 remove-addon-url ExampleAddon
 ```
 
 ## Scheduling daily backups via Task Scheduler
