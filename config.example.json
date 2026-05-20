@@ -1,0 +1,28 @@
+{
+  "install_root": "C:\\HorizonXI\\Game",
+  "ignore_addons": [
+    "dynamic_entity_renamer"
+  ],
+  "backup": {
+    "destination": "C:\\Users\\YOUR_USERNAME\\horizonxi-tools\\backups",
+    "retention": 14,
+    "paths": [
+      "config",
+      "scripts\\default.txt"
+    ],
+    "include_loaded_addons": true,
+    "exclude_globs": [
+      "*.log",
+      "*.tmp"
+    ]
+  },
+  "updates": {
+    "source": "default_txt",
+    "github_token": "",
+    "manual_addons": [],
+    "include_plugins": false,
+    "custom_urls": {},
+    "notify_on_update": true,
+    "cache_seconds": 300
+  }
+}
